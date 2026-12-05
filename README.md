@@ -43,13 +43,6 @@ Saat ini terbuka untuk **freelance, magang, dan posisi junior developer**.
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-## 📌 Proyek Unggulan
-
-- **Coffee Shop Mobile App** — Aplikasi pemesanan dan pembayaran menggunakan Dart serta Hive.
-- **Money Tracker** — Aplikasi pencatatan pemasukan dan pengeluaran.
-- **Company Profile** — Website profil perusahaan yang responsif dan modern.
-- **Portfolio Website** — Showcase proyek, skill, dan pengalaman.
-
 ## 📊 Statistik GitHub
 
 <div align="center">
